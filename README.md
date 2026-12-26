@@ -2,9 +2,9 @@
 
 在博客文章页的评论表单里，自动填入**昵称、邮箱、网址**。空白字段才填，已有内容不覆盖。
 
-这是 `博客评论自动填充-Edge扩展` 的 Firefox 版本，功能与 Edge 版一致，仅调整了 Firefox 需要的清单配置并补充了图标。
+本仓库专门维护 Firefox 版本，功能与 Edge 版一致，仅调整了 Firefox 需要的清单配置并补充了图标；Edge 版本见 [blog-comment-autofill-edge](https://github.com/Ficorcc/blog-comment-autofill-edge)。
 
-## 安装（Firefox 140 及以上）
+## 安装（Firefox 142 及以上）
 
 ### 方式一：临时加载（无需签名，重启 Firefox 后失效）
 
